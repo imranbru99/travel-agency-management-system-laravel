@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+  <circle cx="960" cy="180" r="190" fill="none" stroke="#fbbf24" stroke-opacity="0.22" stroke-width="2"/>
+  <circle cx="960" cy="180" r="125" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+  <path d="M0 540 Q320 430 620 510 T1200 470 L1200 675 L0 675 Z" fill="#000000" fill-opacity="0.22"/>
+  <text x="80" y="305" font-family="Georgia, serif" font-size="22" font-weight="bold" letter-spacing="6" fill="#fbbf24">GROUP UMRAH</text>
+  <text x="80" y="365" font-family="Georgia, serif" font-size="44" font-weight="bold" fill="#ffffff">10-Day Economy Value Packages</text>
+  <rect x="80" y="395" width="90" height="4" rx="2" fill="#fbbf24"/>
+</svg>

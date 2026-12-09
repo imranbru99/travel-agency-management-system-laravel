@@ -293,7 +293,7 @@ flowchart TB
 - **Backend**: PHP 8.3+ / 8.4, Laravel 12, Filament 3, Livewire 3, `bcmath` decimal math
 - **Packages**: `spatie/laravel-permission`, `spatie/laravel-activitylog`, `spatie/laravel-medialibrary`, `spatie/laravel-backup`, `barryvdh/laravel-dompdf`, `maatwebsite/excel`, `pragmarx/google2fa`, `bacon/bacon-qr-code`
 - **Frontend**: Tailwind CSS 4, Alpine.js, Swiper, Vite 6, Playfair Display + Plus Jakarta Sans + Hind Siliguri
-- **Quality**: Pest 3, Larastan (PHPStan Level 5), Laravel Pint, GitHub Actions CI (`.github/workflows/ci.yml`)
+- **Quality**: Pest 3, Larastan (PHPStan Level 5), Laravel Pint
 
 ---
 
